@@ -25,13 +25,7 @@ table(data$gender, data$abortion_opinion)
 # Chi squared
 chisq.test(table(data$gender, data$abortion_opinion))
 
-# Summary statistics for 1st variable 
-mean(data$gender) 
-sd(data$gender)
 
-# summary statistics for 2nd variable - are these needed?
-mean(data$abortion_opinion)
-sd(data$abortion_opinion)
 
 
 
